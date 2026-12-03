@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+body {
+  margin: 0;
+  color: #e6eef2;
+  font-family: 'IBM Plex Sans', system-ui, sans-serif;
+  background-color: #1c2f3b;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 800' preserveAspectRatio='xMidYMid slice'><g fill='none' stroke='%23ffffff' stroke-opacity='0.09' stroke-width='1.5' stroke-linejoin='round' stroke-linecap='round'><path d='M0 120 L90 140 L150 110 L260 170 L330 150 L420 210'/><path d='M150 110 L170 60 L230 40'/><path d='M260 170 L240 240'/><path d='M900 0 L870 90 L930 150 L900 230 L960 300 L940 380'/><path d='M930 150 L1000 130 L1040 170'/><path d='M1200 600 L1110 620 L1060 700 L1120 760'/><path d='M1060 700 L1020 740'/><path d='M380 800 L420 700 L360 640 L430 560 L400 470'/><path d='M360 640 L300 610'/></g></svg>");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+h1,
+h2 {
+  font-family: 'Bricolage Grotesque', system-ui, sans-serif;
+}
