@@ -1,16 +1,37 @@
-# React + Vite
+# Portfolio: Sandra Gangelmaier
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Persönliche Portfolio-Seite von Sandra Gangelmaier, Applikationsentwicklerin aus Fischamend (Niederösterreich).
 
-Currently, two official plugins are available:
+🔗 **Live:** [sandra-portfolio-eight.vercel.app](https://sandra-portfolio-eight.vercel.app)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Auf der Seite findest du:
+- Eine Übersicht über meine Ausbildung und meinen Weg
+- Ausgewählte Projekte mit Technologien und Einblicken
+- Eine Spiel-Galerie zu BeatWaste
+- Fähigkeiten und Kontaktmöglichkeiten
+- Impressum, Datenschutzerklärung und FAQ
 
-## React Compiler
+## Technologien
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **React** mit **Vite**
+- **Tailwind CSS** für das Design
+- Hosting auf **Vercel**
 
-## Expanding the ESLint configuration
+## Lokal starten
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Voraussetzung: [Node.js](https://nodejs.org/) (LTS-Version)
+
+```bash
+npm install
+npm run dev
+```
+
+Danach ist die Seite unter `http://localhost:5173` erreichbar.
+
+## Bilder
+
+Die Bilder für die Galerie liegen im Ordner `public/images/`. Dateien dort werden direkt unter `/images/...` eingebunden.
+
+## Lizenz und Kontakt
+
+Die Inhalte dieser Seite gehören Sandra Gangelmaier. Bei Fragen erreichst du mich unter sandragangelmaier15@gmail.com.
