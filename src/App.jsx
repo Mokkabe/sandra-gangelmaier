@@ -56,7 +56,7 @@ const faqs = [
   },
 ]
 
-const GITHUB_REPO = 'https://github.com/Mokkabe/sandra-portfolio'
+const GITHUB_REPO = 'https://github.com/Mokkabe/sandra-gangelmaier'
 const FEEDBACK_MAIL = 'mailto:sandragangelmaier15@gmail.com?subject=Feedback%20zu%20deinem%20Portfolio'
 
 // Sechseckraster wie im Bild, mit einigen hervorgehobenen Feldern
